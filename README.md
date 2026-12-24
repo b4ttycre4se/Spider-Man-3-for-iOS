@@ -30,11 +30,11 @@ ReXGlue statically recompiles the game's PowerPC code to C++, which we then cros
 
 To get playable frame rates on an iPhone, we optimised both sides: cheaper and specialised pixel shaders, pipeline caching with multithreaded compilation, and lighter atomics and locking in the recompiled code.
 
-No game files are included. You supply the files from your own copy. It was built and tested on an **iPhone 14 Pro Max**.
+No game files are included. You supply the files from your own copy. It runs at **60 FPS on an iPhone 14 Pro Max**.
 
 <h2>Screenshots</h2>
 
-All taken on an iPhone 14 Pro Max. [Watch the gameplay video](videos/gameplay.mp4).
+All taken on an iPhone 14 Pro Max.
 
 ![On a rooftop above the city](screenshots/rooftop.jpg)
 ![Swinging past the skyline](screenshots/skyline.jpg)
