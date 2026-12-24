@@ -24,7 +24,7 @@ An unofficial native iPhone port of **Spider-Man 3** (Xbox 360), with touch cont
 
 <h2>About</h2>
 
-**Spider-Man 3 for iOS** is a native port of the Xbox 360 version, not an emulator. It is my port, built from [my recomp of *Spider-Man 3*](https://github.com/b4ttycre4se/Spider-Man-3-Recomp), which Second Coat helped with.
+**Spider-Man 3 for iOS** is a native port of the Xbox 360 version, not an emulator. It is built from [my recomp of *Spider-Man 3*](https://github.com/b4ttycre4se/Spider-Man-3-Recomp), which Second Coat helped with. Second Coat did the majority of the work on this port.
 
 ReXGlue statically recompiles the game's PowerPC code to C++, which we then cross-compiled to ARM64. The graphics run on our own Vulkan renderer, which MoltenVK translates to Metal.
 
@@ -91,13 +91,13 @@ Haptics let you feel it when a finger slides to another button, and when swing b
 
 <h2>Credits</h2>
 
-- **iOS port** by b4ttycre4se.
+- **iOS port** by [Second Coat](https://github.com/SecondCoat), who did the majority of the work, and b4ttycre4se.
 - **ReXGlue**, used for static recompilation.
 - [MoltenVK](https://github.com/KhronosGroup/MoltenVK), for Vulkan on Metal.
 
 <h2>Thanks to Second Coat</h2>
 
-Thank you to the people at **Second Coat** for all the help they gave with my [*Spider-Man 3* recomp](https://github.com/b4ttycre4se/Spider-Man-3-Recomp). They are currently working on a new PS2 engine project for *The Getaway*: [Second Coat’s project](https://github.com/SecondCoat/second-coat-london).
+Thank you to the people at **Second Coat** for doing the majority of the work on this iOS port, and for all the help they gave with my [*Spider-Man 3* recomp](https://github.com/b4ttycre4se/Spider-Man-3-Recomp). They are currently working on a new PS2 engine project for *The Getaway*: [Second Coat’s project](https://github.com/SecondCoat/second-coat-london).
 
 <h2>Reporting issues and contributing</h2>
 
