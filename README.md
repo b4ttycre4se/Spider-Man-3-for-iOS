@@ -12,6 +12,7 @@ An unofficial native iPhone port of **Spider-Man 3** (Xbox 360), with touch cont
 [![Latest release](https://img.shields.io/github/v/release/b4ttycre4se/Spider-Man-3-for-iOS?label=release&color=brightgreen)](https://github.com/b4ttycre4se/Spider-Man-3-for-iOS/releases/latest)
 [![iOS 16.4+](https://img.shields.io/badge/platform-iOS%2016.4%2B%20(arm64)-000000?logo=apple&logoColor=white)](https://github.com/b4ttycre4se/Spider-Man-3-for-iOS/releases)
 [![Built with ReXGlue](https://img.shields.io/badge/built%20with-ReXGlue-orange)](#credits)
+[![Vulkan](https://img.shields.io/badge/renderer-Vulkan-AC162C?logo=vulkan&logoColor=white)](#about)
 [![Open issues](https://img.shields.io/github/issues/b4ttycre4se/Spider-Man-3-for-iOS?label=issues)](https://github.com/b4ttycre4se/Spider-Man-3-for-iOS/issues)
 [![Pull requests](https://img.shields.io/github/issues-pr/b4ttycre4se/Spider-Man-3-for-iOS?label=pull%20requests)](https://github.com/b4ttycre4se/Spider-Man-3-for-iOS/pulls)
 
@@ -23,7 +24,7 @@ An unofficial native iPhone port of **Spider-Man 3** (Xbox 360), with touch cont
 
 <h2>About</h2>
 
-**Spider-Man 3 for iOS** is a native port of the Xbox 360 version, not an emulator. It is my port, made with the help of [Second Coat](https://github.com/SecondCoat)'s recomp of *Spider-Man 3*.
+**Spider-Man 3 for iOS** is a native port of the Xbox 360 version, not an emulator. It is my port, built from [my recomp of *Spider-Man 3*](https://github.com/b4ttycre4se/Spider-Man-3-Recomp), which Second Coat helped with.
 
 ReXGlue statically recompiles the game's PowerPC code to C++, which we then cross-compiled to ARM64. The graphics run on our own Vulkan renderer, which MoltenVK translates to Metal.
 
@@ -70,7 +71,7 @@ The PC, PS2, PS3, PSP and Wii versions will not work.
 | Swing to boost | Slide from swing to boost |
 | Camera | Drag any free part of the screen |
 
-Haptics let you feel it when a finger slides to another button. Controllers work too.
+Haptics let you feel it when a finger slides to another button, and when swing boost help gives the boost. Controllers work too.
 
 <h2>Launcher and settings</h2>
 
@@ -85,14 +86,23 @@ Haptics let you feel it when a finger slides to another button. Controllers work
 <h2>Good to know</h2>
 
 - 30 FPS is the original frame rate and runs cooler.
-- Choosing Red, Black, Goblin or Peter gives you no missions, and your save remembers the choice. Pick **Story** to play the campaign.
+- Choosing Red, Black, Goblin or Peter gives you free roam with no missions, apart from the New Goblin races. Your save remembers the choice. Pick **Story** to play the campaign.
 - Turn off **Touch controls** to play with a controller only.
 
 <h2>Credits</h2>
 
 - **iOS port** by b4ttycre4se.
-- [Second Coat](https://github.com/SecondCoat), for their help and their *Spider-Man 3* recomp.
 - **ReXGlue**, used for static recompilation.
 - [MoltenVK](https://github.com/KhronosGroup/MoltenVK), for Vulkan on Metal.
 
-*Spider-Man 3* and its trademarks belong to their owners. This is an unofficial fan project and is not affiliated with or endorsed by them.
+<h2>Thanks to Second Coat</h2>
+
+Thank you to the people at **Second Coat** for all the help they gave with my [*Spider-Man 3* recomp](https://github.com/b4ttycre4se/Spider-Man-3-Recomp). They are currently working on a new PS2 engine project for *The Getaway*: [Second Coat’s project](https://github.com/SecondCoat/second-coat-london).
+
+<h2>Reporting issues and contributing</h2>
+
+Please include your iPhone model, iOS version, mission or location, launcher settings and steps to reproduce a problem. Logs or screenshots are useful. Pull requests and technical feedback are welcome. **Do not attach game files.**
+
+<h2>Disclaimer</h2>
+
+This is an unofficial fan project and is not affiliated with or endorsed by the game’s rights holders. All game names, characters, and assets remain the property of their respective owners.
