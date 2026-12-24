@@ -3,7 +3,7 @@
 
 <div align="center">
 
-An unofficial native iPhone port of **Spider-Man 3** (Xbox 360), statically recompiled with ReXGlue, with touch controls built for the game and its own launcher. It plays from your own game files.
+An unofficial native iPhone port of **Spider-Man 3** (Xbox 360), with touch controls designed for the game, haptics and its own launcher. It plays from your own game files.
 
 <a href="https://en.wikipedia.org/wiki/Spider-Man_3_(video_game)">
   <img src="https://m.media-amazon.com/images/I/51ZwdZAJLpL.jpg" alt="Spider-Man 3 Xbox 360 cover art" width="260">
@@ -21,13 +21,17 @@ An unofficial native iPhone port of **Spider-Man 3** (Xbox 360), statically reco
 
 ---
 
-## About
+<h2>About</h2>
 
-**Spider-Man 3 for iOS** is a native iOS port of the Xbox 360 version of *Spider-Man 3*. It is not an emulator. ReXGlue statically recompiles the game's PowerPC code to C++, which is then cross-compiled to ARM64. Graphics run on our own Vulkan renderer, which MoltenVK translates to Metal.
+**Spider-Man 3 for iOS** is a native port of the Xbox 360 version, not an emulator. It is my port, made with the help of [Second Coat](https://github.com/SecondCoat)'s recomp of *Spider-Man 3*.
 
-No game files are included. You supply the files from your own copy.
+ReXGlue statically recompiles the game's PowerPC code to C++, which we then cross-compiled to ARM64. The graphics run on our own Vulkan renderer, which MoltenVK translates to Metal.
 
-## Screenshots
+To get playable frame rates on an iPhone, we optimised both sides: cheaper and specialised pixel shaders, pipeline caching with multithreaded compilation, and lighter atomics and locking in the recompiled code.
+
+No game files are included. You supply the files from your own copy. It was built and tested on an **iPhone 14 Pro Max**.
+
+<h2>Screenshots</h2>
 
 All taken on an iPhone 14 Pro Max. [Watch the gameplay video](videos/ScreenRecording_12-24-2026%2002-06-35_1_squished.mp4).
 
@@ -37,42 +41,19 @@ All taken on an iPhone 14 Pro Max. [Watch the gameplay video](videos/ScreenRecor
 ![Above a busy junction](screenshots/traffic.jpg)
 ![At street level](screenshots/street.jpg)
 
-## Features
+<h2>What game files you need</h2>
 
-- **Native ARM64 code:** the game is recompiled ahead of time, not emulated.
-- **Built for iPhone frame rates:** cheaper and specialised pixel shaders, pipeline caching with multithreaded compilation, and lighter atomics and locking in the recompiled code.
-- **Touch controls** designed for this game, with haptic feedback.
-- **Controller support**, with the option to turn touch controls off.
-- **Launcher** for graphics, control and game settings.
+**The extracted files of your own Xbox 360 copy of Spider-Man 3:** the folder containing `default.xex` and its pack files.
 
-## Touch controls
+The PC, PS2, PS3, PSP and Wii versions will not work.
 
-- **Sprint:** push the analogue stick past its edge.
-- **Swing to boost:** slide from the swing button to the boost button.
-- **Camera:** drag on any free part of the screen.
-- **Haptics:** feel it when a finger slides to another button.
-
-## Launcher
-
-| Graphics | Controls | Game |
-|:--:|:--:|:--:|
-| ![Graphics settings](screenshots/launcher-graphics.jpg) | ![Control settings](screenshots/launcher-controls.jpg) | ![Game settings](screenshots/launcher-game.jpg) |
-
-- **Graphics:** 30, 60 or Max frame rate (30 is original and runs cooler), fill the screen, and a frame rate counter.
-- **Controls:** Minimal or Xbox 360 button style, camera speed, button size and opacity, swing boost help and haptics.
-- **Game:** choose Story, Red, Black, Goblin or Peter, skip the intro movies or title screen, toggle sound, and choose the game data folder. Characters other than Story have no missions.
-
-## What game files you need
-
-The extracted files of your own **Xbox 360** copy of *Spider-Man 3*: the folder containing `default.xex` and its pack files. The PC, PS2, PS3, PSP and Wii versions will not work.
-
-## Requirements
+<h2>Requirements</h2>
 
 - An iPhone on **iOS 16.4 or later**. Only the iPhone 14 Pro Max has been tested.
 - A sideloading tool to sign and install the IPA.
 - The game files described above.
 
-## Installing
+<h2>Installing</h2>
 
 1. Sign and install the IPA with your usual sideloading tool.
 2. Copy your extracted game folder somewhere the Files app can see it.
@@ -80,9 +61,38 @@ The extracted files of your own **Xbox 360** copy of *Spider-Man 3*: the folder 
 4. Select the folder containing `default.xex`.
 5. Tap **Play**.
 
-## Credits
+<h2>Touch controls</h2>
 
-- **iOS port** by b4ttycre4se and [Second Coat](https://github.com/SecondCoat).
-- **ReXGlue** for static recompilation.
-- **[MoltenVK](https://github.com/KhronosGroup/MoltenVK)** for Vulkan on Metal.
-- *Spider-Man 3* and its trademarks belong to their owners. This is an unofficial fan project and includes none of the game's files.
+| Action | Control |
+|:--|:--|
+| Move | Analogue stick |
+| Sprint | Push the stick past its edge |
+| Swing to boost | Slide from swing to boost |
+| Camera | Drag any free part of the screen |
+
+Haptics let you feel it when a finger slides to another button. Controllers work too.
+
+<h2>Launcher and settings</h2>
+
+| Graphics | Controls | Game |
+|:--:|:--:|:--:|
+| ![Graphics settings](screenshots/launcher-graphics.jpg) | ![Control settings](screenshots/launcher-controls.jpg) | ![Game settings](screenshots/launcher-game.jpg) |
+
+- **Graphics:** 30, 60 or Max frame rate, fill the screen and a frame rate counter.
+- **Controls:** Minimal or Xbox 360 buttons, camera speed, button size and opacity, swing boost help and haptics.
+- **Game:** character, skip intro movies and title screen, sound and game data folder.
+
+<h2>Good to know</h2>
+
+- 30 FPS is the original frame rate and runs cooler.
+- Choosing Red, Black, Goblin or Peter gives you no missions, and your save remembers the choice. Pick **Story** to play the campaign.
+- Turn off **Touch controls** to play with a controller only.
+
+<h2>Credits</h2>
+
+- **iOS port** by b4ttycre4se.
+- [Second Coat](https://github.com/SecondCoat), for their help and their *Spider-Man 3* recomp.
+- **ReXGlue**, used for static recompilation.
+- [MoltenVK](https://github.com/KhronosGroup/MoltenVK), for Vulkan on Metal.
+
+*Spider-Man 3* and its trademarks belong to their owners. This is an unofficial fan project and is not affiliated with or endorsed by them.
