@@ -34,7 +34,7 @@ No game files are included. You supply the files from your own copy. It was buil
 
 <h2>Screenshots</h2>
 
-All taken on an iPhone 14 Pro Max. [Watch the gameplay video](videos/ScreenRecording_12-24-2026%2002-06-35_1_squished.mp4).
+All taken on an iPhone 14 Pro Max. [Watch the gameplay video](videos/gameplay.mp4).
 
 ![On a rooftop above the city](screenshots/rooftop.jpg)
 ![Swinging past the skyline](screenshots/skyline.jpg)
